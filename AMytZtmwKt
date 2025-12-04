@@ -1,0 +1,7 @@
+from random import choice
+
+foods = ['pizza', 'sushi', 'burger', 'tacos', 'pasta']
+drink = ['coke', 'water', 'juice', 'milk', 'tea']
+
+print("Today's lunch is", choice(foods))
+print("And I'll have a glass of", choice(drink))
